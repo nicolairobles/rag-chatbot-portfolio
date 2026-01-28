@@ -1,0 +1,14 @@
+# RAG Chatbot with Document Upload — deployment dependencies
+# Python 3.10+ recommended (3.11 used in project_2/environment.yml)
+# Use langchain_community ChatOpenAI for OpenAI; do not install langchain-openai
+# (it pulls langchain-core>=1.0 which breaks langchain 0.3.x).
+
+streamlit>=1.45.0
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.58,<1.0
+sentence-transformers>=4.1.0
+faiss-cpu>=1.11.0
+unstructured>=0.17.0
+pypdf>=4.0.0
+openai>=1.0.0

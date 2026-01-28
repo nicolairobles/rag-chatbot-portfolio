@@ -10,6 +10,7 @@ env/
 .env
 .env.local
 .env.*.local
+.streamlit/secrets.toml
 
 # Build / output
 dist/
